@@ -1,0 +1,26 @@
+# dependências
+node_modules/
+
+# variáveis privadas
+.env
+
+# logs
+npm-debug.log*
+
+# sistema
+.DS_Store
+Thumbs.db
+
+# vscode
+.vscode/
+
+# banco local
+*.sqlite
+*.sqlite3
+
+# quickdb
+json.sqlite
+
+# arquivos temporários
+temp/
+cache/
